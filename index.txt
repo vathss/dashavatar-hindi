@@ -1,0 +1,1452 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>दशावतार कलरिंग बुक + फ्री वीर जटायु बुक (2027 संस्करण) | 1 खरीदें, 1 मुफ्त — ₹199</title>
+  <meta name="description" content="अपने बच्चे को मोबाइल से दूर रखकर दें 33-पेज A4 दशावतार कलरिंग बुक PDF। भगवान विष्णु के सभी 10 अवतारों की 20 आसान बोल्ड-आउटलाइन कलरिंग शीट्स + 10 बोनस हिंदी कहानियाँ और क्विज़ (उम्र 4–12)। आज सिर्फ ₹199 में तुरंत डाउनलोड करें।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Tiro Devanagari Hindi"', '"Noto Sans Devanagari"', 'Georgia', 'serif'],
+            sans: ['"Noto Sans Devanagari"', '"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF6EE',
+            ivory: '#F5EFE2',
+            saffron: '#E58A28',
+            'saffron-deep': '#D2601A',
+            gold: '#D9B05B',
+            'gold-bright': '#F3D27A',
+            maroon: '#56211A',
+            'maroon-deep': '#38130E',
+            ink: '#2E221D',
+            muted: '#EDE5D6',
+            'muted-foreground': '#6F5F56',
+            border: '#E5D5BC',
+            card: '#FFFDF9',
+            primary: '#D2601A',
+            secondary: '#56211A',
+            accent: '#D9B05B',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --gradient-divine: linear-gradient(135deg, #E58A28 0%, #D2601A 50%, #7C2D12 100%);
+      --gradient-gold: linear-gradient(135deg, #F3D27A 0%, #D9B05B 50%, #B8862D 100%);
+      --gradient-cream: radial-gradient(ellipse at top, #FFFDF8 0%, #F5EFE2 100%);
+      --gradient-temple: linear-gradient(180deg, #4E1C16 0%, #2D0F0B 100%);
+      --shadow-divine: 0 20px 60px -15px rgba(210, 96, 26, 0.35), 0 0 80px rgba(217, 176, 91, 0.22);
+      --shadow-gold: 0 10px 30px -10px rgba(210, 96, 26, 0.42);
+      --shadow-card: 0 4px 24px -8px rgba(78, 28, 22, 0.14);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--gradient-cream);
+      color: #2E221D;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .bg-temple {
+      background: var(--gradient-temple);
+    }
+
+    .bg-divine {
+      background: var(--gradient-divine);
+    }
+
+    .bg-gold-gradient {
+      background: var(--gradient-gold);
+    }
+
+    .text-gold-gradient {
+      background: var(--gradient-gold);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      padding: 0.14em 0;
+      margin: -0.14em 0;
+    }
+
+    .shadow-divine {
+      box-shadow: var(--shadow-divine);
+    }
+
+    .shadow-gold {
+      box-shadow: var(--shadow-gold);
+    }
+
+    .shadow-card-soft {
+      box-shadow: var(--shadow-card);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 0.95; transform: scale(1.06); }
+    }
+
+    @keyframes particleRise {
+      0% { opacity: 0; transform: translateY(0) scale(1); }
+      15% { opacity: 0.85; }
+      100% { opacity: 0; transform: translateY(-95vh) scale(0.35); }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-120%) skewX(-20deg); }
+      100% { transform: translateX(220%) skewX(-20deg); }
+    }
+
+    @keyframes livePing {
+      0% { transform: scale(1); opacity: 0.85; }
+      75%, 100% { transform: scale(2.15); opacity: 0; }
+    }
+
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .animate-glow {
+      animation: glowPulse 3.5s ease-in-out infinite;
+    }
+
+    .live-dot::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background: #22C55E;
+      animation: livePing 1.6s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+
+    .cta-btn {
+      position: relative;
+      overflow: hidden;
+      background: var(--gradient-divine);
+      box-shadow: var(--shadow-gold);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .cta-btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+      transform: translateX(-120%) skewX(-20deg);
+      animation: shimmerSweep 3.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px -8px rgba(210, 96, 26, 0.55);
+      filter: brightness(1.04);
+    }
+
+    .cta-btn:active {
+      transform: translateY(0);
+    }
+
+    .hero-particle {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #F3D27A 0%, rgba(243, 210, 122, 0) 70%);
+      pointer-events: none;
+      animation: particleRise linear infinite;
+    }
+
+    @keyframes barShimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(220%); }
+    }
+    .bar-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+      animation: barShimmer 2.6s ease-in-out infinite;
+    }
+
+    .sacred-divider {
+      height: 1px;
+      width: 8rem;
+      background: var(--gradient-gold);
+    }
+
+    .preview-tab[aria-selected="true"] {
+      background: linear-gradient(180deg, #4E1C16 0%, #2D0F0B 100%);
+      color: #F3D27A;
+      border-color: #D9B05B;
+      box-shadow: 0 8px 20px -8px rgba(78, 28, 22, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink selection:bg-gold/30 selection:text-maroon-deep">
+
+  <main class="relative overflow-x-clip">
+
+    <!-- 0. STICKY TOP URGENCY + LIVE SALES BAR -->
+    <div class="sticky top-0 z-50 bg-maroon-deep text-cream shadow-divine border-b border-gold/30">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-2.5 sm:gap-x-4 gap-y-1 px-3 py-2 text-center leading-none">
+        <span class="inline-flex items-center gap-1 text-[10px] sm:text-xs font-semibold uppercase tracking-[0.1em] sm:tracking-[0.16em] text-gold-bright whitespace-nowrap">
+          <svg class="h-3.5 w-3.5 sm:h-4 sm:w-4 shrink-0 text-gold-bright" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/>
+          </svg>
+          ₹199 ऑफर समाप्त होने में
+        </span>
+
+        <div class="inline-flex items-center gap-1.5 rounded bg-white/10 px-2 py-1 font-mono text-xs sm:text-sm font-bold leading-none tracking-wider text-gold-bright whitespace-nowrap" aria-label="Offer countdown timer">
+          <span class="js-cd-hrs">03</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-min">59</span>
+          <span class="text-gold/80">:</span>
+          <span class="js-cd-sec">55</span>
+        </div>
+
+        <span class="hidden sm:inline-flex items-center gap-2 rounded-full border border-emerald-400/35 bg-emerald-950/60 px-3 py-1 text-[11px] font-semibold text-emerald-200">
+          <span class="relative inline-block h-2 w-2 rounded-full bg-emerald-400 live-dot"></span>
+          <span>पिछले 1 घंटे में <strong class="js-hourly-sales font-bold text-white">9</strong> लोगों ने खरीदा</span>
+        </span>
+      </div>
+    </div>
+
+    <!-- 1. HERO SECTION (ROYAL MAROON & GOLD TEMPLE THEME) -->
+    <section class="relative overflow-hidden bg-temple text-cream">
+      <!-- Ambient radial temple glows -->
+      <div class="pointer-events-none absolute -top-24 left-1/2 h-[420px] w-[420px] -translate-x-1/2 rounded-full bg-saffron/20 blur-[110px] animate-glow"></div>
+      <div class="pointer-events-none absolute bottom-0 right-0 h-[340px] w-[340px] rounded-full bg-gold/15 blur-[100px]"></div>
+
+      <!-- Rising golden particles container -->
+      <div id="hero-particles" class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-y-6 gap-x-10 px-4 pt-5 pb-12 sm:px-6 md:pt-8 md:pb-14 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-7">
+
+        <!-- A. Badges + Headline (Top on Mobile | Top-Left on Desktop) -->
+        <div class="lg:col-span-7 lg:col-start-1 lg:row-start-1 text-center lg:text-left lg:self-end">
+          <div class="flex flex-wrap items-center justify-center gap-2 lg:justify-start">
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-gold/45 bg-saffron/20 px-3 py-1 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.12em] sm:tracking-[0.16em] text-gold-bright">
+              <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+              आशादीप किड्स &middot; उम्र 4–12 वर्ष
+            </span>
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-950/55 px-3 py-1 text-[10px] sm:text-[11px] font-semibold text-emerald-200">
+              <span class="relative inline-block h-2 w-2 rounded-full bg-emerald-400 live-dot"></span>
+              <span>पिछले 1 घंटे में <strong class="js-hourly-sales text-white">9</strong> ऑर्डर</span>
+            </span>
+          </div>
+
+          <h1 style="font-variant-numeric: lining-nums;" class="mt-3 sm:mt-5 font-serif text-[1.52rem] sm:text-[2.5rem] lg:text-[3.1rem] font-extrabold leading-[1.3] sm:leading-[1.24] tracking-tight text-cream drop-shadow-[0_3px_12px_rgba(0,0,0,0.55)]">
+            बच्चों को स्क्रीन से दूर रखें
+            <span class="block text-gold-gradient mt-1 sm:mt-2 drop-shadow-[0_2px_16px_rgba(242,193,78,0.4)]">10 अवतार + 1 बुक बिल्कुल मुफ्त!</span>
+          </h1>
+        </div>
+
+        <!-- B. Hero Royal Poster Image (Immediately below Title on Mobile | Right Column on Desktop) -->
+        <div class="lg:col-span-5 lg:col-start-8 lg:row-start-1 lg:row-span-2 flex justify-center">
+          <div class="relative w-full max-w-[360px] sm:max-w-[400px] lg:max-w-[430px]">
+            <div class="pointer-events-none absolute -inset-4 rounded-3xl bg-gold/20 blur-2xl animate-glow"></div>
+            <div id="hero-slider" class="relative overflow-hidden rounded-2xl border-2 border-gold/60 bg-maroon-deep shadow-divine select-none touch-pan-y cursor-grab active:cursor-grabbing">
+              <div id="hero-track" class="flex w-[200%] will-change-transform" style="transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); transform: translateX(0%);">
+                <div class="w-1/2 shrink-0">
+                  <img
+                    src="./hero_hi.jpg"
+                    alt="दशावतार कलरिंग और कहानी बुक — भगवान विष्णु के सभी 10 पावन अवतार, 33 A4 Printable PDF Pages"
+                    class="w-full h-auto block object-cover pointer-events-none"
+                    draggable="false"
+                  />
+                </div>
+                <div class="w-1/2 shrink-0">
+                  <img
+                    src="./jatayu_slide2_hi.jpg?v=2"
+                    alt="1 खरीदें, 1 मुफ्त — फ्री बोनस बुक: वीर जटायु कलरिंग बुक (2027 संस्करण)"
+                    class="w-full h-auto block object-cover pointer-events-none"
+                    draggable="false"
+                  />
+                </div>
+              </div>
+              <!-- Two sleek floating slide dots over the image -->
+              <div class="absolute bottom-9 sm:bottom-10 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2 rounded-full bg-black/45 px-2.5 py-1.5 backdrop-blur-sm border border-white/15">
+                <span id="hero-dot-0" role="button" aria-label="Slide 1" class="h-2 w-5 rounded-full bg-gold-bright transition-all duration-300 cursor-pointer"></span>
+                <span id="hero-dot-1" role="button" aria-label="Slide 2" class="h-2 w-2 rounded-full bg-white/60 transition-all duration-300 cursor-pointer"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- C. Subtitle, Checklist, Live Demand Bar, CTA & Trust Badges -->
+        <div class="lg:col-span-7 lg:col-start-1 lg:row-start-2 text-center lg:text-left lg:self-start">
+          <p class="mx-auto max-w-xl text-base leading-relaxed text-cream/85 sm:text-lg lg:mx-0">
+            बच्चों को मोबाइल स्क्रीन से दूर रखकर दें भगवान विष्णु के सभी <strong class="font-semibold text-gold-bright">10 पावन अवतारों की 20 आसान बोल्ड-आउटलाइन A4 कलरिंग शीट्स</strong> — साथ में छोटी सचित्र हिंदी कहानियाँ और क्विज़ जिन्हें आप घर पर अनलिमिटेड प्रिंट कर सकते हैं।
+          </p>
+
+          <!-- 4 Hero Feature Checks -->
+          <ul class="mx-auto mt-5 grid max-w-xl grid-cols-1 gap-2.5 text-left sm:grid-cols-2 lg:mx-0">
+            <li class="flex items-start gap-2.5 text-sm text-cream/90">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span>20 आसान बोल्ड-आउटलाइन A4 कलरिंग शीट्स</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-cream/90">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span>कोई दोहराव नहीं — हर अवतार के 2 अलग दृश्य</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-cream/90">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span>घर पर अनलिमिटेड कॉपियाँ प्रिंट करें</span>
+            </li>
+            <li class="flex items-start gap-2.5 text-sm text-cream/90">
+              <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gradient-to-br from-gold-bright to-saffron text-maroon-deep">
+                <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span>बोनस: 10 छोटी हिंदी कहानियाँ व मज़ेदार क्विज़</span>
+            </li>
+          </ul>
+
+          <!-- Advanced High-Converting Live Demand & Verified Social Proof Card -->
+          <div class="mx-auto mt-5 max-w-xl overflow-hidden rounded-2xl border border-gold/40 bg-gradient-to-br from-[#3D140F]/95 via-[#2C0E0A]/95 to-[#220A07]/95 p-3.5 sm:p-4 text-left shadow-[0_14px_34px_-12px_rgba(0,0,0,0.65)] backdrop-blur-md lg:mx-0">
+            <!-- Top Row: Real Parent Avatar Stack + Live Radar Viewers + Hourly Velocity Pill -->
+            <div class="flex flex-wrap items-center justify-between gap-2.5">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <div class="flex -space-x-2 shrink-0">
+                  <img src="./avatar_1.jpg" alt="Indian parent" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                  <img src="./avatar_2.jpg" alt="Indian parent" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                  <img src="./avatar_3.jpg" alt="Indian parent" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                  <img src="./avatar_4.jpg" alt="Indian parent" class="h-7 w-7 rounded-full object-cover ring-2 ring-[#2C0E0A] border border-gold/50" />
+                </div>
+                <div class="leading-tight min-w-0">
+                  <div class="flex items-center gap-1.5 text-xs sm:text-[13px] font-semibold text-cream">
+                    <span class="relative flex h-2 w-2 shrink-0">
+                      <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-75"></span>
+                      <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-400"></span>
+                    </span>
+                    <span><strong class="js-live-viewers font-bold text-white">24</strong> माता-पिता अभी देख रहे हैं</span>
+                  </div>
+                  <div class="mt-0.5 flex items-center gap-1 text-[11px] text-gold-bright/90">
+                    <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                    <span class="font-semibold text-cream/85">4.9/5</span>
+                    <span class="text-cream/60">&middot; 1,240+ भारतीय परिवार</span>
+                  </div>
+                </div>
+              </div>
+
+              <span class="inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-saffron/20 px-2.5 py-1 text-[11px] font-bold text-gold-bright whitespace-nowrap">
+                <svg class="h-3.5 w-3.5 text-gold-bright shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
+                <span>पिछले 1 घंटे में <strong class="js-hourly-sales text-white">9</strong> ऑर्डर</span>
+              </span>
+            </div>
+
+            <!-- Middle Row: Live Verified Activity Micro-Feed -->
+            <div class="mt-2.5 flex items-center gap-2 rounded-xl border border-gold/15 bg-black/25 px-2.5 py-1.5 text-[11px] sm:text-xs text-cream/85">
+              <span class="grid h-4 w-4 shrink-0 place-items-center rounded-full bg-emerald-500/20 text-emerald-300">
+                <svg class="h-2.5 w-2.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <span id="hero-live-ticker" class="truncate transition-opacity duration-300">
+                <strong class="text-gold-bright font-semibold">स्नेहा जोशी</strong> (पुणे) ने अभी डाउनलोड किया &middot; <span class="text-cream/60">2m पहले</span>
+              </span>
+            </div>
+
+            <!-- Bottom Row: Today's ₹199 Launch Batch Allocation Bar -->
+            <div class="mt-2.5">
+              <div class="flex items-center justify-between gap-2 text-[11px] sm:text-xs leading-snug">
+                <span class="text-cream/75">आज का ₹199 लॉन्च बैच: <strong class="js-batch-pct text-gold-bright font-bold">87% बुक हो चुका</strong></span>
+                <span class="font-bold text-emerald-300 whitespace-nowrap">सिर्फ <span class="js-copies-left">13</span> कॉपी बाकी</span>
+              </div>
+              <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-cream/15">
+                <div class="js-batch-bar bar-shimmer relative h-full w-[87%] overflow-hidden rounded-full bg-gradient-to-r from-saffron via-gold-bright to-emerald-400 transition-all duration-700"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CTA + Price Pill -->
+          <div class="mt-6 flex flex-col items-center gap-3.5 sm:flex-row sm:justify-center lg:justify-start">
+            <button type="button" data-open-checkout class="cta-btn inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full px-6 sm:px-8 py-4 text-base font-bold text-cream whitespace-nowrap">
+              अभी PDF डाउनलोड करें — ₹199
+              <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <div class="flex w-full sm:w-auto items-center justify-center gap-3 rounded-2xl border border-gold/30 bg-maroon-deep/75 px-4 py-2.5 backdrop-blur-sm">
+              <span class="rounded-full bg-gold-gradient px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-maroon-deep">
+                80% OFF
+              </span>
+              <div class="text-left leading-tight">
+                <div class="flex items-baseline gap-2">
+                  <span class="font-serif text-3xl font-bold text-gold-bright">₹199</span>
+                  <span class="text-sm text-cream/50 line-through">₹999</span>
+                </div>
+                <p class="text-[11px] text-cream/70">एक बार भुगतान &middot; लाइफटाइम प्रिंट</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-cream/75 lg:justify-start">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
+              UPI / GPay / PhonePe
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
+              तुरंत PDF डाउनलोड
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="h-4 w-4 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect width="12" height="8" x="6" y="14"/></svg>
+              33 A4 प्रिंट-रेडी पेज
+            </span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 2. WHAT'S INSIDE — 4 PILLARS + ALL 10 SACRED AVATARS (EXACT VEDAS RHYTHM) -->
+    <section id="whats-inside" class="relative py-16 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">33-पेज PDF में क्या-क्या है</p>
+          <h2 class="mt-3 font-serif text-3xl font-bold text-secondary sm:text-4xl md:text-5xl">
+            नन्हे हाथों के लिए बनी आसान और पावन कलरिंग बुक
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="mt-5 text-base text-muted-foreground">
+            भगवान विष्णु के सभी 10 अवतारों की 20 मोटी-आउटलाइन A4 कलरिंग शीट्स — हर शीट पर कलर-आइडिया बैज और उम्र 4–12 के बच्चों के लिए सरल हिंदी कहानियाँ।
+          </p>
+        </div>
+
+        <!-- 4 Highlight Cards (Matching Vedas 4-Card Row) -->
+        <div class="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl font-bold text-secondary">20 कलरिंग शीट्स</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              क्रेयॉन, स्केच पेन और कलर पेंसिल के लिए बनी मोटी, साफ काली आउटलाइन — एक भी चित्र दोहराया नहीं गया है।
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl font-bold text-secondary">कलर-आइडिया बैज</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              हर कलरिंग शीट पर एक छोटा कलर-रेफरेंस बैज दिया गया है ताकि 4–12 साल के बच्चे आत्मविश्वास से रंग भर सकें।
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl font-bold text-secondary">10 बोनस कहानियाँ</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              हर अवतार के कलरिंग पेजों के साथ एक छोटी रंगीन हिंदी कहानी, जीवन की सीख और मज़ेदार मिनी-क्विज़ भी शामिल है।
+            </p>
+          </div>
+
+          <div class="group rounded-2xl border border-border bg-card p-6 shadow-card-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold">
+            <div class="grid h-12 w-12 place-items-center rounded-xl bg-temple text-gold-bright shadow-sm">
+              <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3 class="mt-5 font-serif text-2xl font-bold text-secondary">सम्मान प्रमाण-पत्र</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              सभी 10 अवतार पूरे करने पर बच्चे का प्रिंटेबल आशादीप सम्मान प्रमाण-पत्र फ्रेम करें और उनका उत्साह बढ़ाएँ।
+            </p>
+          </div>
+        </div>
+
+        <!-- All 10 Sacred Avatars Block (Left 3D Floating Book + Right Structured Table) -->
+        <div class="mt-14 rounded-3xl border border-gold/35 bg-card p-5 shadow-card-soft sm:p-8 lg:p-10">
+          <div class="text-center">
+            <span class="inline-flex items-center rounded-full border border-gold/40 bg-ivory px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+              भगवान विष्णु के सभी 10 पावन अवतार
+            </span>
+            <h3 class="mt-3 font-serif text-3xl font-bold text-secondary sm:text-4xl">
+              मत्स्य से कल्कि अवतार तक की संपूर्ण यात्रा
+            </h3>
+            <p class="mx-auto mt-2 max-w-xl text-sm text-muted-foreground sm:text-base">
+              हर एक अवतार के लिए 2 अलग-अलग बोल्ड-आउटलाइन A4 कलरिंग शीट्स + 1 छोटी सचित्र हिंदी कहानी।
+            </p>
+          </div>
+
+          <div class="mt-10 grid items-start gap-8 lg:grid-cols-12">
+            <!-- Left 3D Sacred Collector Book -->
+            <div class="lg:col-span-4 flex flex-col items-center justify-center lg:sticky lg:top-24">
+              <div class="relative w-full max-w-[290px] sm:max-w-[320px]">
+                <div class="pointer-events-none absolute inset-4 rounded-full bg-gold/25 blur-3xl animate-glow"></div>
+                <img
+                  src="./book_3d_hi.jpg"
+                  alt="Dashavatar Coloring and Story Book 3D Royal Maroon and Gold Collector Edition"
+                  class="relative mx-auto w-full h-auto animate-float mix-blend-multiply"
+                />
+              </div>
+              <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-ivory px-4 py-1.5 text-xs font-semibold text-secondary">
+                <span class="h-2 w-2 rounded-full bg-primary"></span>
+                33 A4 पेज &middot; अनलिमिटेड बार प्रिंट करें
+              </div>
+            </div>
+
+            <!-- Right 10 Avatars Table -->
+            <div class="lg:col-span-8">
+              <div class="overflow-hidden rounded-2xl border border-border bg-cream/60">
+                <div class="hidden sm:grid sm:grid-cols-12 bg-temple px-4 py-3 text-xs font-semibold uppercase tracking-wider text-gold-bright">
+                  <div class="col-span-1">#</div>
+                  <div class="col-span-4">अवतार</div>
+                  <div class="col-span-7">2 अलग कलरिंग शीट्स शामिल (+ बोनस हिंदी कहानी)</div>
+                </div>
+                <div id="avatars-list" class="divide-y divide-border/80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PEEK INSIDE THE PAGES (LUXURY GOLDEN-CREAM VISUAL SHOWCASE) -->
+    <section class="relative bg-muted/45 py-16 sm:py-20 border-y border-border/60">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">अंदर की झलक</p>
+          <h2 class="mt-3 font-serif text-3xl font-bold text-secondary sm:text-4xl md:text-5xl">
+            अंदर की बोल्ड-आउटलाइन कलरिंग शीट्स देखें
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="mt-4 text-sm sm:text-base text-muted-foreground">
+            मोटी आउटलाइन वाले A4 कलरिंग पेज, बोनस कहानी कार्ड और बच्चे के प्रिंटेबल सम्मान प्रमाण-पत्र की झलक देखें।
+          </p>
+        </div>
+
+        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-2.5 sm:gap-3" role="tablist" aria-label="Inside page previews">
+          <button type="button" role="tab" aria-selected="true" data-preview-tab="stories" class="preview-tab w-full sm:w-auto rounded-full border border-border bg-card px-5 py-3 sm:py-2.5 text-xs sm:text-sm font-semibold text-secondary transition-all hover:border-gold">
+            1. बोल्ड-आउटलाइन कलरिंग शीट्स
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-preview-tab="certificate" class="preview-tab w-full sm:w-auto rounded-full border border-border bg-card px-5 py-3 sm:py-2.5 text-xs sm:text-sm font-semibold text-secondary transition-all hover:border-gold">
+            2. A4 प्रिंट सेट और आशादीप प्रमाण-पत्र
+          </button>
+        </div>
+
+        <div class="mt-8 grid items-center gap-8 rounded-3xl border border-gold/40 bg-card p-5 shadow-card-soft sm:p-8 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <div class="overflow-hidden rounded-2xl border border-gold/35 bg-ivory shadow-sm">
+              <img
+                id="preview-img"
+                src="./peek_1_hi.jpg"
+                alt="Dashavatar full-color story pages and bold-outline A4 coloring sheets with crayons"
+                class="w-full h-auto block object-cover"
+              />
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 text-left">
+            <span id="preview-badge" class="inline-flex items-center rounded-full border border-gold/40 bg-ivory px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-primary">
+              20 आसान A4 कलरिंग शीट्स
+            </span>
+            <h3 id="preview-title" class="mt-3 font-serif text-3xl font-bold text-secondary">
+              4–12 साल के बच्चों के लिए आसान और साफ आउटलाइंस
+            </h3>
+            <p id="preview-desc" class="mt-3 text-sm sm:text-base leading-relaxed text-muted-foreground">
+              सभी 10 अवतारों के साथ 2 बिल्कुल अलग बोल्ड-आउटलाइन A4 कलरिंग शीट्स (कुल 20 शीट्स), कलर-आइडिया बैज और बच्चों की जिज्ञासा बढ़ाने वाली छोटी सचित्र हिंदी कहानी मिलती है।
+            </p>
+            <ul id="preview-bullets" class="mt-5 space-y-2.5 text-sm font-medium text-ink">
+              <li class="flex items-center gap-2.5"><span class="text-primary font-bold">&#10003;</span> क्रेयॉन, स्केच पेन और कलर पेंसिल सभी के साथ बेहतरीन</li>
+              <li class="flex items-center gap-2.5"><span class="text-primary font-bold">&#10003;</span> हर कलरिंग शीट पर कलर-आइडिया गाइड बैज</li>
+              <li class="flex items-center gap-2.5"><span class="text-primary font-bold">&#10003;</span> कोई उलझी हुई रेखा या दोहराया हुआ चित्र नहीं</li>
+            </ul>
+            <button type="button" data-open-checkout class="cta-btn mt-6 inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold text-cream">
+              सभी 33 पेज अनलॉक करें — ₹199
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WHY PARENTS LOVE THIS BOOK + 3-STEP INSTANT PRINT -->
+    <section class="relative py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">डिलीवरी का कोई इंतज़ार नहीं</p>
+          <h2 class="mt-3 font-serif text-3xl font-bold text-secondary sm:text-4xl md:text-5xl">
+            डाउनलोड से कलरिंग टेबल तक सिर्फ 2 मिनट में
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+        </div>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl border border-gold/35 bg-card p-6 text-center shadow-card-soft">
+            <span class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-gold-gradient font-serif text-xl font-bold text-maroon-deep shadow-sm">1</span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-secondary">UPI / कार्ड से ₹199 का भुगतान करें</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              GPay, PhonePe, Paytm, UPI या डेबिट/क्रेडिट कार्ड से तेज़ और 100% सुरक्षित पेमेंट।
+            </p>
+          </div>
+          <div class="rounded-2xl border border-gold/35 bg-card p-6 text-center shadow-card-soft">
+            <span class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-gold-gradient font-serif text-xl font-bold text-maroon-deep shadow-sm">2</span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-secondary">तुरंत A4 PDF डाउनलोड करें</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              भुगतान करते ही 33-पेज की हाई-रिज़ॉल्यूशन आशादीप PDF तुरंत स्क्रीन और ईमेल पर प्राप्त करें।
+            </p>
+          </div>
+          <div class="rounded-2xl border border-gold/35 bg-card p-6 text-center shadow-card-soft">
+            <span class="mx-auto grid h-11 w-11 place-items-center rounded-full bg-gold-gradient font-serif text-xl font-bold text-maroon-deep shadow-sm">3</span>
+            <h3 class="mt-4 font-serif text-2xl font-bold text-secondary">अनलिमिटेड कॉपियाँ प्रिंट करें</h3>
+            <p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              घर पर या किसी भी नज़दीकी प्रिंट शॉप से सामान्य A4 पेपर पर प्रिंट कराएँ — भाई-बहनों या रिटर्न गिफ्ट के लिए बार-बार प्रिंट करें!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LOVED BY INDIAN PARENTS (TESTIMONIALS) -->
+    <section class="relative overflow-hidden bg-temple py-16 text-cream sm:py-20 md:py-24">
+      <div class="pointer-events-none absolute -top-20 right-0 h-80 w-80 rounded-full bg-gold/15 blur-[100px]"></div>
+      <div class="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-gold">1,240+ भारतीय माता-पिता की पसंद</p>
+          <h2 class="mt-3 font-serif text-3xl font-bold text-cream sm:text-4xl md:text-5xl">
+            खुश बच्चे, और मोबाइल-फ्री सुकून भरी शामें
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+        </div>
+
+        <div class="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex gap-0.5 text-gold" aria-label="5 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+              </div>
+              <p class="mt-3 text-sm leading-relaxed text-cream/85">
+                "मेरी 6 साल की बेटी लगातार 2 घंटे तक YouTube भूल गई! उसे गोवर्धन पर्वत उठाते श्री कृष्ण में रंग भरना और मिनी-क्विज़ करना बहुत पसंद आया।"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img src="./avatar_1.jpg" alt="मीरा नायर — Kochi" class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm" />
+              <div>
+                <p class="text-sm font-semibold text-cream">मीरा नायर</p>
+                <p class="text-xs text-cream/60">6 साल की बेटी की माँ &middot; कोच्चि</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex gap-0.5 text-gold" aria-label="5 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+              </div>
+              <p class="mt-3 text-sm leading-relaxed text-cream/85">
+                "मैंने अपने बेटे और भतीजे के लिए पास की प्रिंट शॉप से 2 सेट प्रिंट कराए। आउटलाइन बहुत मोटी और साफ हैं — ₹199 में बच्चों के लिए सबसे बढ़िया एक्टिविटी!"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img src="./avatar_2.jpg" alt="रोहित कुलकर्णी — Pune" class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm" />
+              <div>
+                <p class="text-sm font-semibold text-cream">रोहित कुलकर्णी</p>
+                <p class="text-xs text-cream/60">8 साल के बेटे के पिता &middot; पुणे</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex gap-0.5 text-gold" aria-label="5 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+              </div>
+              <p class="mt-3 text-sm leading-relaxed text-cream/85">
+                "हिंदी कहानियाँ इतनी सरल और रोचक भाषा में हैं कि अब मेरा बेटा मत्स्य से लेकर कल्कि तक सभी 10 अवतारों के नाम खुद सुना देता है!"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img src="./avatar_3.jpg" alt="कविता शर्मा — Jaipur" class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm" />
+              <div>
+                <p class="text-sm font-semibold text-cream">कविता शर्मा</p>
+                <p class="text-xs text-cream/60">7 साल के बेटे की माँ &middot; जयपुर</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-2xl border border-cream/15 bg-cream/5 p-6 backdrop-blur-sm">
+            <div>
+              <div class="flex gap-0.5 text-gold" aria-label="5 out of 5 stars">
+                <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+              </div>
+              <p class="mt-3 text-sm leading-relaxed text-cream/85">
+                "हर एक कलरिंग शीट बिल्कुल अलग है। अंत में जब हमने आशादीप का प्रमाण-पत्र साइन करके फ्रेम कराया तो बच्चे खुशी से झूम उठे!"
+              </p>
+            </div>
+            <div class="mt-5 flex items-center gap-3 border-t border-cream/15 pt-4">
+              <img src="./avatar_4.jpg" alt="संदीप वर्मा — Lucknow" class="h-11 w-11 shrink-0 rounded-full border border-gold/60 object-cover shadow-sm" />
+              <div>
+                <p class="text-sm font-semibold text-cream">संदीप वर्मा</p>
+                <p class="text-xs text-cream/60">दो बच्चों के पिता &middot; लखनऊ</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+        <!-- 5B. FREE BONUS BOOK: VEER JATAYU (BUY 1 GET 1 FREE) -->
+    <section id="jatayu-bonus" class="py-14 sm:py-20 bg-gradient-to-b from-maroon-deep via-[#380b14] to-maroon-deep text-cream border-y border-gold/30">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="grid items-center gap-8 md:grid-cols-2">
+          <div class="relative mx-auto w-full max-w-[360px] sm:max-w-[400px]">
+            <div class="pointer-events-none absolute -inset-3 rounded-3xl bg-emerald-500/20 blur-2xl"></div>
+            <div class="relative overflow-hidden rounded-2xl border-2 border-gold/60 shadow-divine">
+              <img
+                src="./jatayu_slide2_hi.jpg?v=2"
+                alt="1 खरीदें, 1 मुफ्त — वीर जटायु कलरिंग और कहानी बुक (2027 संस्करण)"
+                class="w-full h-auto block object-cover"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          <div class="text-center md:text-left">
+            <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/50 bg-emerald-950/70 px-3.5 py-1 text-xs font-extrabold uppercase tracking-wider text-emerald-300">
+              🎁 1 खरीदें, 1 मुफ्त • FREE BONUS BOOK
+            </span>
+            <h2 class="mt-4 font-serif text-3xl sm:text-4xl font-extrabold leading-tight text-cream">
+              आज के ऑर्डर के साथ पाएं
+              <span class="block text-gold-gradient mt-1">वीर जटायु (2027 संस्करण) बिल्कुल मुफ्त!</span>
+            </h2>
+            <p class="mt-4 text-sm sm:text-base leading-relaxed text-cream/85">
+              रामायण के महावीर जटायु के साहस और धर्म-रक्षा की अमर गाथा — अब बच्चों के लिए <strong>16 आसान A4 कलरिंग और कहानी पेजेज़</strong> में। दशावतार बुक के साथ यह पूरी ₹249 मूल्य की बोनस PDF बुक आज <strong>₹0 (बिल्कुल मुफ्त)</strong> में तुरंत मिलेगी।
+            </p>
+            <ul class="mt-5 space-y-2.5 text-left text-sm text-cream/90">
+              <li class="flex items-start gap-2.5">
+                <span class="mt-0.5 text-emerald-400 font-bold">✓</span>
+                <span><strong>16 A4 प्रिंट-रेडी पेजेज़:</strong> रामायण के दृश्य, श्री राम, माता सीता और वीर जटायु की आसान आउटलाइन</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-0.5 text-emerald-400 font-bold">✓</span>
+                <span><strong>2027 स्पेशल एडिशन:</strong> दशावतार बुक डाउनलोड करते ही तुरंत दोनों PDF मिलेंगी</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="mt-0.5 text-emerald-400 font-bold">✓</span>
+                <span><strong>₹249 मूल्य → आज ₹0 मुफ्त:</strong> अनलिमिटेड प्रिंट और लाइफटाइम एक्सेस</span>
+              </li>
+            </ul>
+            <div class="mt-7">
+              <button
+                type="button"
+                data-open-checkout
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-saffron via-gold to-gold-bright px-7 py-3.5 text-sm sm:text-base font-extrabold text-maroon-deep shadow-divine transition-transform hover:scale-[1.02] active:scale-[0.98]"
+              >
+                <span>दोनों बुक पाएं — सिर्फ ₹199 में</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TODAY'S OFFER (PRICING STACK) -->
+    <section id="offer" class="py-16 sm:py-20 md:py-24">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">आज का विशेष ऑफर</p>
+          <h2 class="mt-3 font-serif text-3xl font-bold text-secondary sm:text-4xl md:text-5xl">
+            बच्चों के लिए सबसे पावन और रचनात्मक उपहार
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+          <p class="mt-5 text-base text-muted-foreground">
+            एक बार भुगतान करें। तुरंत डाउनलोड करें। हमेशा अनलिमिटेड प्रिंट करें।
+          </p>
+        </div>
+
+        <div class="mt-8 sm:mt-10 overflow-hidden rounded-3xl border-2 border-gold/60 bg-card shadow-divine">
+          <div class="bg-temple px-4 py-3 text-center sm:px-6 sm:py-3.5">
+            <span class="block text-[11px] sm:text-xs font-bold uppercase tracking-[0.12em] sm:tracking-[0.2em] text-gold-bright leading-snug">
+              &#10022; सीमित समय का लॉन्च ऑफर — सिर्फ आज के लिए &#10022;
+            </span>
+          </div>
+
+          <!-- Live Velocity Strip (Mobile Stacked, Desktop Inline) -->
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 border-b border-border bg-emerald-50 px-4 py-2.5 text-center text-xs font-semibold text-emerald-800">
+            <span class="inline-flex items-center gap-1.5">
+              <span class="relative inline-block h-2 w-2 shrink-0 rounded-full bg-emerald-500 live-dot"></span>
+              <span>पिछले 1 घंटे में <strong class="js-hourly-sales">9</strong> माता-पिता ने खरीदा</span>
+            </span>
+            <span class="hidden sm:inline text-emerald-400">&bull;</span>
+            <span class="text-emerald-700">₹199 में सिर्फ <strong class="js-copies-left">13</strong> कॉपी बाकी</span>
+          </div>
+
+          <div class="p-4 sm:p-8 md:p-10">
+            <div class="divide-y divide-border text-[13px] sm:text-base">
+              <div class="flex items-start justify-between gap-3 py-3 sm:py-3.5">
+                <span class="min-w-0 flex-1 font-medium leading-snug text-ink">20 बोल्ड-आउटलाइन A4 दशावतार कलरिंग शीट्स</span>
+                <span class="shrink-0 font-semibold tabular-nums text-muted-foreground">₹399</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 py-3 sm:py-3.5">
+                <span class="min-w-0 flex-1 font-medium leading-snug text-ink">10 सचित्र हिंदी कहानियाँ और मिनी-क्विज़</span>
+                <span class="shrink-0 font-semibold tabular-nums text-muted-foreground">₹249</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 py-3 sm:py-3.5">
+                <span class="min-w-0 flex-1 font-medium leading-snug text-ink">हर शीट पर कलर-आइडिया रेफरेंस बैज</span>
+                <span class="shrink-0 font-semibold tabular-nums text-muted-foreground">₹51</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 py-3 sm:py-3.5">
+                <span class="min-w-0 flex-1 font-medium leading-snug text-ink">प्रिंटेबल आशादीप सम्मान प्रमाण-पत्र</span>
+                <span class="shrink-0 font-semibold tabular-nums text-muted-foreground">₹51</span>
+              </div>
+              <div class="flex items-start justify-between gap-3 py-3 sm:py-3.5 bg-emerald-50/80 -mx-2 px-2 rounded-lg">
+                <span class="min-w-0 flex-1 font-bold leading-snug text-emerald-900">🎁 1 खरीदें, 1 मुफ्त: वीर जटायु कलरिंग बुक (2027 संस्करण)</span>
+                <span class="shrink-0 font-extrabold tabular-nums text-emerald-700"><span class="line-through text-muted-foreground font-normal mr-1">₹249</span> मुफ्त</span>
+              </div>
+              <div class="flex items-center justify-between gap-3 py-3.5 font-bold text-secondary">
+                <span>कुल मूल्य</span>
+                <span class="shrink-0 text-base sm:text-lg tabular-nums line-through text-muted-foreground">₹999</span>
+              </div>
+            </div>
+
+            <div class="mt-5 rounded-2xl border border-gold/40 bg-ivory/85 px-4 py-5 sm:p-6 text-center">
+              <p class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.16em] text-primary">सिर्फ आज &middot; तुरंत A4 PDF डाउनलोड</p>
+              <p class="mt-1 font-serif text-5xl sm:text-7xl font-bold leading-none text-secondary">₹199</p>
+              <div class="mt-3 flex justify-center">
+                <span class="inline-block rounded-full bg-saffron/15 px-3.5 py-1.5 text-[11px] sm:text-xs font-bold leading-snug text-primary">
+                  ₹800 की बचत (80% OFF) &middot; अनलिमिटेड प्रिंट
+                </span>
+              </div>
+            </div>
+
+            <button type="button" data-open-checkout class="cta-btn mt-6 flex w-full items-center justify-center gap-2 rounded-full px-5 sm:px-8 py-4 text-sm sm:text-lg font-bold text-cream whitespace-nowrap">
+              33-पेज PDF डाउनलोड करें — ₹199
+              <svg class="h-4 w-4 sm:h-5 sm:w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+
+            <p class="mt-4 text-center text-[11px] sm:text-xs leading-relaxed text-muted-foreground">
+              100% सुरक्षित UPI / GPay / PhonePe / कार्ड &middot; तुरंत डाउनलोड
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FINAL EMOTIONAL CTA -->
+    <section class="relative overflow-hidden bg-temple py-20 text-cream md:py-24">
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(243,210,122,0.14),transparent_65%)]"></div>
+      <div class="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
+        <h2 class="font-serif text-3xl font-bold leading-tight text-cream sm:text-5xl">
+          मोबाइल स्क्रीन को बदलें
+          <span class="block text-gold-gradient mt-1">पावन दशावतार कलरिंग में</span>
+        </h2>
+        <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-cream/80 sm:text-lg">
+          अपने बच्चे को भगवान विष्णु के सभी 10 अवतारों में रंग भरने का आनंद दें — अभी डाउनलोड करें और 2 मिनट में पहली शीट प्रिंट करें।
+        </p>
+
+        <!-- Large Countdown -->
+        <div class="mt-8 flex items-center justify-center gap-2 sm:gap-3">
+          <div class="flex min-w-[60px] sm:min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-3 sm:px-4 py-2.5 sm:py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-hrs">03</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">घंटे</span>
+          </div>
+          <span class="text-xl sm:text-2xl font-bold text-gold">:</span>
+          <div class="flex min-w-[60px] sm:min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-3 sm:px-4 py-2.5 sm:py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-min">59</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">मिनट</span>
+          </div>
+          <span class="text-xl sm:text-2xl font-bold text-gold">:</span>
+          <div class="flex min-w-[60px] sm:min-w-[68px] flex-col items-center rounded-2xl border border-gold/30 bg-maroon-deep/90 px-3 sm:px-4 py-2.5 sm:py-3 shadow-inner">
+            <span class="font-mono text-2xl font-bold text-gold-bright sm:text-3xl js-cd-sec">55</span>
+            <span class="mt-1 text-[10px] font-semibold uppercase tracking-widest text-cream/60">सेकंड</span>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <button type="button" data-open-checkout class="cta-btn inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full px-10 py-4 text-base font-bold text-cream sm:text-lg">
+            अभी डाउनलोड करें — ₹199
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          </button>
+          <p class="mt-4 text-xs text-cream/65">
+            तुरंत A4 PDF &middot; अनलिमिटेड प्रिंट &middot; एक बार का भुगतान
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ SECTION -->
+    <section id="faq" class="py-16 sm:py-20">
+      <div class="mx-auto max-w-3xl px-4 sm:px-6">
+        <div class="text-center">
+          <p class="text-xs font-semibold uppercase tracking-[0.22em] text-primary">अक्सर पूछे जाने वाले सवाल</p>
+          <h2 class="mt-3 font-serif text-3xl font-bold text-secondary sm:text-4xl md:text-5xl">
+            आपके सभी सवालों के जवाब
+          </h2>
+          <div class="sacred-divider mx-auto mt-5"></div>
+        </div>
+
+        <div id="faq-list" class="mt-12 space-y-3"></div>
+
+        <div class="mt-12 text-center">
+          <button type="button" data-open-checkout class="cta-btn inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full px-9 py-4 text-base font-bold text-cream">
+            अभी PDF डाउनलोड करें — ₹199
+          </button>
+          <p class="mt-5 text-sm text-muted-foreground">
+            कोई सहायता चाहिए? हमें ईमेल करें:
+            <a href="mailto:vathss@gmail.com" class="font-semibold text-primary underline-offset-4 hover:underline">
+              vathss@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="border-t border-border bg-muted/45 py-10 text-center">
+      <div class="mx-auto max-w-4xl px-4">
+        <p class="font-serif text-2xl font-bold text-secondary">ॐ नमो भगवते वासुदेवाय</p>
+        <p class="mt-1 text-xs font-semibold text-secondary/80">आशादीप &bull; हिंदी किड्स एडिशन</p>
+        <p class="mt-2 text-xs text-muted-foreground">
+          सहायता: <a href="mailto:vathss@gmail.com" class="font-medium text-primary hover:underline">vathss@gmail.com</a>
+        </p>
+        <p class="mt-2 text-xs text-muted-foreground">
+          &copy; 2026 आशादीप प्रकाशन (Ashadeep Publishing). सर्वाधिकार सुरक्षित।
+        </p>
+      </div>
+    </footer>
+
+    <!-- Spacer for fixed bottom bar -->
+    <div class="h-20"></div>
+
+    <!-- 10. LIVE SOCIAL PROOF POPUP TOAST -->
+    <div
+      id="social-proof-toast"
+      role="status"
+      aria-live="polite"
+      class="fixed inset-x-3 bottom-[76px] z-40 mx-auto max-w-[340px] transition-all duration-500 translate-y-4 opacity-0 pointer-events-none md:inset-x-auto md:bottom-20 md:right-6 md:mx-0 md:max-w-[310px]"
+    >
+      <div class="relative flex items-start gap-3 rounded-2xl border border-gold/40 bg-card/95 p-3.5 pr-8 shadow-divine backdrop-blur-md">
+        <div class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-saffron/15 text-primary">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </div>
+        <div class="min-w-0 text-left">
+          <p id="toast-buyer" class="text-xs font-semibold text-secondary">स्नेहा जोशी (पुणे)</p>
+          <p class="text-[11px] text-muted-foreground">ने अभी दशावतार कलरिंग बुक खरीदी</p>
+          <p class="mt-0.5 inline-flex items-center gap-1 text-[10px] font-medium text-primary">
+            <svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg>
+            <span id="toast-time">सत्यापित &middot; 2 मिनट पहले</span>
+          </p>
+        </div>
+        <button
+          type="button"
+          id="toast-dismiss"
+          aria-label="Dismiss notification"
+          class="absolute right-2 top-2 rounded-full p-1 text-muted-foreground hover:bg-muted"
+        >
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 11. STICKY BOTTOM BAR (ANDROID + DESKTOP — EXACT VEDAS LAYOUT) -->
+    <div class="fixed inset-x-0 bottom-0 z-50 border-t border-gold/35 bg-card/95 px-3 py-2.5 shadow-divine backdrop-blur-md sm:px-5">
+      <div class="mx-auto flex max-w-4xl items-center justify-between md:justify-center gap-3 md:gap-8">
+        <div class="leading-tight md:flex md:items-center md:gap-3">
+          <div class="flex items-center gap-1.5">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-muted-foreground">सिर्फ आज</p>
+            <span class="hidden sm:inline-flex items-center gap-1 rounded-full bg-emerald-100 px-2 py-0.5 text-[10px] font-bold text-emerald-800">
+              <span class="js-hourly-sales">9</span> बिके/घंटा
+            </span>
+          </div>
+          <p class="font-serif text-2xl font-bold text-secondary sm:text-2xl md:text-3xl leading-none">
+            ₹199 <span class="font-sans text-sm font-normal text-muted-foreground line-through md:text-base">₹999</span>
+          </p>
+        </div>
+
+        <div class="hidden md:flex items-center gap-1.5">
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-hrs">03</span>
+          </div>
+          <span class="font-bold text-secondary">:</span>
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-min">59</span>
+          </div>
+          <span class="font-bold text-secondary">:</span>
+          <div class="flex flex-col items-center rounded-lg bg-temple px-2.5 py-1.5 font-mono text-sm font-bold text-gold-bright">
+            <span class="js-cd-sec">55</span>
+          </div>
+        </div>
+
+        <button type="button" data-open-checkout class="cta-btn inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full px-5 sm:px-7 py-2.5 text-xs sm:text-sm font-bold text-cream whitespace-nowrap">
+          अभी खरीदें — ₹199
+          <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 12. CHECKOUT PREVIEW MODAL (Until SuperProfile link is added) -->
+    <div id="checkout-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-maroon-deep/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="relative w-full max-w-md overflow-hidden rounded-3xl border-2 border-gold/60 bg-card shadow-divine">
+        <div class="bg-temple px-6 py-4 text-cream">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-gold-bright">Instant PDF Checkout</span>
+            <button type="button" id="modal-close" aria-label="Close checkout preview" class="rounded-full p-1 text-cream/80 hover:bg-white/10 hover:text-white">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+          </div>
+          <h3 id="modal-title" class="mt-1 font-serif text-2xl font-bold text-cream">Dashavatar Coloring Book (A4 PDF)</h3>
+        </div>
+        <div class="p-6 text-left">
+          <div class="flex items-center justify-between rounded-2xl border border-border bg-ivory p-4">
+            <div>
+              <p class="text-xs font-semibold text-muted-foreground">33-Page A4 Printable PDF</p>
+              <p class="font-serif text-lg font-bold text-secondary">Ashadeep Kids Edition</p>
+            </div>
+            <div class="text-right">
+              <p class="font-serif text-3xl font-bold text-primary leading-none">₹199</p>
+              <p class="text-xs text-muted-foreground line-through">₹999</p>
+            </div>
+          </div>
+          <ul class="mt-4 space-y-2 text-xs sm:text-sm text-ink">
+            <li class="flex items-center gap-2"><span class="text-primary font-bold">&#10003;</span> 20 Bold-Outline Easy Coloring Sheets (Zero Repeats)</li>
+            <li class="flex items-center gap-2"><span class="text-primary font-bold">&#10003;</span> Bonus: 10 Short Illustrated Hindi Stories &amp; Quizzes</li>
+            <li class="flex items-center gap-2"><span class="text-primary font-bold">&#10003;</span> Printable Ashadeep Certificate + Unlimited A4 Prints</li>
+          </ul>
+          <div class="mt-5 rounded-xl border border-gold/50 bg-ivory p-3 text-xs text-secondary">
+            <strong>Pre-Deployment Preview:</strong> Share your SuperProfile checkout link when you're ready to deploy to GitHub Pages and every Buy button will redirect straight to your live ₹199 payment page.
+          </div>
+          <button type="button" id="modal-ok-btn" class="cta-btn mt-5 w-full rounded-full py-3.5 text-sm font-bold text-cream">
+            Got It — Back to Page
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <script>
+    (function () {
+      // Live SuperProfile Checkout URL (plug in before GitHub deployment)
+      const CHECKOUT_URL = 'https://superprofile.bio/vp/YZw8p8Ni';
+
+      // 1. Populate all 10 Sacred Avatars (Vedas-style clean table)
+      const avatars = [
+        { num: 1, name: 'मत्स्य अवतार (Matsya)', desc: '2 कलरिंग शीट्स: कमल-तरंगों पर चतुर्भुज मत्स्य-विष्णु + राजा मनु की नाव बचाती सुनहरी मछली (+ छोटी कहानी)।' },
+        { num: 2, name: 'कूर्म अवतार (Kurma)', desc: '2 कलरिंग शीट्स: मंदराचल पर्वत को थामे विशाल कछुआ + समुद्र मंथन का पावन दृश्य (+ छोटी कहानी)।' },
+        { num: 3, name: 'वराह अवतार (Varaha)', desc: '2 कलरिंग शीट्स: दिव्य कमल सिंहासन पर भगवान वराह + धरती माता की रक्षा करते हुए (+ छोटी कहानी)।' },
+        { num: 4, name: 'नृसिंह अवतार (Narasimha)', desc: '2 कलरिंग शीट्स: स्तंभ से प्रकट होते भगवान नृसिंह + बालक प्रह्लाद को आशीर्वाद देते हुए (+ छोटी कहानी)।' },
+        { num: 5, name: 'वामन अवतार (Vamana)', desc: '2 कलरिंग शीट्स: छतरी लिए नन्हे वामन देव + तीन पग में ब्रह्मांड नापने का दृश्य (+ छोटी कहानी)।' },
+        { num: 6, name: 'परशुराम अवतार (Parashurama)', desc: '2 कलरिंग शीट्स: फरसा धारण किए वीर परशुराम + हिमालय वन में हिरणों संग ध्यान (+ छोटी कहानी)।' },
+        { num: 7, name: 'श्री राम अवतार (Sri Rama)', desc: '2 कलरिंग शीट्स: अयोध्या में धनुषधारी श्री राम + पंचवटी में माता सीता व हनुमान संग (+ छोटी कहानी)।' },
+        { num: 8, name: 'श्री कृष्ण अवतार (Sri Krishna)', desc: '2 कलरिंग शीट्स: कनिष्ठा उंगली पर गोवर्धन पर्वत उठाते श्री कृष्ण + वृंदावन में बांसुरी वादन (+ छोटी कहानी)।' },
+        { num: 9, name: 'बुद्ध अवतार (Buddha)', desc: '2 कलरिंग शीट्स: शांत कमल सरोवर के पास भगवान बुद्ध + बोधि वृक्ष के नीचे ध्यान (+ छोटी कहानी)।' },
+        { num: 10, name: 'कल्कि अवतार (Kalki)', desc: '2 कलरिंग शीट्स: श्वेत अश्व देवदत्त के संग कल्कि + सुनहरे प्रभात में धर्म की विजय (+ छोटी कहानी)।' },
+      ];
+
+      const avatarsList = document.getElementById('avatars-list');
+      if (avatarsList) {
+        avatarsList.innerHTML = avatars.map(function (a) {
+          return (
+            '<div class="grid grid-cols-1 gap-1 px-4 py-3.5 transition-colors hover:bg-ivory/80 sm:grid-cols-12 sm:items-center sm:gap-3">' +
+              '<div class="flex items-center gap-2.5 sm:col-span-5">' +
+                '<span class="inline-grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold/25 font-mono text-xs font-bold text-secondary">' + a.num + '</span>' +
+                '<span class="font-serif text-lg font-bold text-secondary sm:text-base">' + a.name + '</span>' +
+              '</div>' +
+              '<p class="pl-8 text-xs leading-relaxed text-muted-foreground sm:col-span-7 sm:pl-0 sm:text-sm">' + a.desc + '</p>' +
+            '</div>'
+          );
+        }).join('');
+      }
+
+      // 2. Interactive Peek Inside Tabs
+      const previewData = {
+        stories: {
+          img: './peek_1_hi.jpg',
+          alt: 'दशावतार बोल्ड-आउटलाइन A4 कलरिंग शीट्स और सचित्र हिंदी कहानी कार्ड',
+          badge: '20 आसान A4 कलरिंग शीट्स',
+          title: '4–12 साल के बच्चों के लिए आसान और साफ आउटलाइंस',
+          desc: 'सभी 10 अवतारों के साथ 2 बिल्कुल अलग बोल्ड-आउटलाइन A4 कलरिंग शीट्स (कुल 20 शीट्स), कलर-आइडिया बैज और बच्चों की जिज्ञासा बढ़ाने वाली छोटी सचित्र हिंदी कहानी मिलती है।',
+          bullets: [
+            'क्रेयॉन, स्केच पेन और कलर पेंसिल सभी के साथ बेहतरीन',
+            'हर कलरिंग शीट पर कलर-आइडिया गाइड बैज',
+            'कोई उलझी हुई रेखा या दोहराया हुआ चित्र नहीं',
+          ],
+        },
+        certificate: {
+          img: './peek_2_hi.jpg',
+          alt: 'प्रिंट की हुई A4 कलरिंग शीट्स और आशादीप सम्मान प्रमाण-पत्र',
+          badge: 'A4 प्रिंट सेट + प्रमाण-पत्र',
+          title: 'अनलिमिटेड A4 कॉपी प्रिंट करें और प्रमाण-पत्र फ्रेम करें',
+          desc: 'हर पेज सामान्य A4 पेपर के लिए बिल्कुल सटीक सेट किया गया है। जब आपका बच्चा सभी 10 अवतारों में रंग भर ले, तो शाही मरून-गोल्ड आशादीप सम्मान प्रमाण-पत्र प्रिंट करके साइन करें।',
+          bullets: [
+            'किसी भी होम प्रिंटर या लोकल प्रिंट शॉप पर साफ प्रिंट होता है',
+            'भाई-बहनों, कज़िन्स या रिटर्न गिफ्ट के लिए बार-बार प्रिंट करें',
+            'आशादीप का आधिकारिक कमल-दीया सम्मान प्रमाण-पत्र शामिल',
+          ],
+        },
+      };
+
+      const previewImg = document.getElementById('preview-img');
+      const previewBadge = document.getElementById('preview-badge');
+      const previewTitle = document.getElementById('preview-title');
+      const previewDesc = document.getElementById('preview-desc');
+      const previewBullets = document.getElementById('preview-bullets');
+      const previewTabs = document.querySelectorAll('[data-preview-tab]');
+
+      previewTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const key = tab.getAttribute('data-preview-tab');
+          const data = previewData[key];
+          if (!data) return;
+          previewTabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
+          if (previewImg) { previewImg.src = data.img; previewImg.alt = data.alt; }
+          if (previewBadge) previewBadge.textContent = data.badge;
+          if (previewTitle) previewTitle.textContent = data.title;
+          if (previewDesc) previewDesc.textContent = data.desc;
+          if (previewBullets) {
+            previewBullets.innerHTML = data.bullets.map(function (b) {
+              return '<li class="flex items-center gap-2.5"><span class="text-primary font-bold">&#10003;</span> ' + b + '</li>';
+            }).join('');
+          }
+        });
+      });
+
+      // 3. Interactive FAQ Accordion (first open by default)
+      const faqs = [
+        {
+          q: 'क्या यह फिजिकल किताब है या प्रिंटेबल PDF?',
+          a: 'यह एक हाई-रिज़ॉल्यूशन 33-पेज A4 प्रिंटेबल PDF (तुरंत डिजिटल डाउनलोड) है। इसमें डिलीवरी का कोई इंतज़ार नहीं — पेमेंट के तुरंत बाद डाउनलोड करें और घर या पास की प्रिंट शॉप से जितनी बार चाहें प्रिंट कराएँ।',
+        },
+        {
+          q: 'यह दशावतार कलरिंग बुक किस उम्र के बच्चों के लिए सबसे अच्छी है?',
+          a: 'यह 4 से 12 साल के बच्चों के लिए विशेष रूप से बनाई गई है। छोटे बच्चों को मोटी आउटलाइन और कलर-आइडिया बैज बहुत पसंद आते हैं, जबकि बड़े बच्चे हिंदी कहानियाँ, सीख और मिनी-क्विज़ का आनंद लेते हैं।',
+        },
+        {
+          q: 'किताब के अंदर कहानियाँ किस भाषा में हैं?',
+          a: 'सभी 10 रंगीन कहानी पेज, संवाद, नैतिक सीख और मिनी-क्विज़ सरल, रोचक और बच्चों के अनुकूल हिंदी में लिखे गए हैं।',
+        },
+        {
+          q: 'क्या मैं इन कलरिंग शीट्स को एक से अधिक बार प्रिंट कर सकता/सकती हूँ?',
+          a: 'जी हाँ! आपको इस PDF का लाइफटाइम एक्सेस मिलता है। आप भाई-बहनों के लिए अतिरिक्त कॉपी निकाल सकते हैं या श्री कृष्ण और श्री राम जैसे पसंदीदा पेज दोबारा प्रिंट कर सकते हैं।',
+        },
+        {
+          q: '₹199 पेमेंट करने के बाद मुझे PDF कैसे मिलेगी?',
+          a: 'UPI, GPay, PhonePe, Paytm या कार्ड से ₹199 का भुगतान पूरा होते ही कुछ ही सेकंड में आपको स्क्रीन पर और आपके ईमेल पर तुरंत डाउनलोड लिंक मिल जाएगा।',
+        },
+        {
+          q: 'क्या इसके लिए किसी खास प्रिंटर की ज़रूरत है?',
+          a: 'बिल्कुल नहीं! किसी भी सामान्य A4 होम प्रिंटर से शानदार प्रिंट निकलता है — या आप PDF को WhatsApp पर किसी भी लोकल प्रिंट शॉप पर भेजकर मिनटों में प्रिंट ले सकते हैं।',
+        },
+      ];
+
+      let openFaqIdx = 0;
+      const faqList = document.getElementById('faq-list');
+
+      function renderFaqs() {
+        if (!faqList) return;
+        faqList.innerHTML = faqs.map(function (item, idx) {
+          const isOpen = openFaqIdx === idx;
+          return (
+            '<button type="button" data-faq-idx="' + idx + '" aria-expanded="' + isOpen + '" class="block w-full rounded-2xl border ' + (isOpen ? 'border-gold' : 'border-border') + ' bg-card p-5 text-left shadow-card-soft transition-all hover:border-gold/70">' +
+              '<div class="flex items-center justify-between gap-4">' +
+                '<span class="font-semibold text-secondary text-sm sm:text-base">' + item.q + '</span>' +
+                '<svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-200 ' + (isOpen ? 'rotate-180' : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>' +
+              '</div>' +
+              (isOpen ? '<p class="mt-3 text-sm leading-relaxed text-muted-foreground">' + item.a + '</p>' : '') +
+            '</button>'
+          );
+        }).join('');
+      }
+
+      if (faqList) {
+        faqList.addEventListener('click', function (e) {
+          const btn = e.target.closest('[data-faq-idx]');
+          if (!btn) return;
+          const idx = Number(btn.getAttribute('data-faq-idx'));
+          openFaqIdx = openFaqIdx === idx ? -1 : idx;
+          renderFaqs();
+        });
+        renderFaqs();
+      }
+
+      // 4. Synchronized 4-Hour Countdown Timer
+      const DURATION_MS = 4 * 60 * 60 * 1000 - 5000;
+      let endTime = Date.now() + DURATION_MS;
+      try {
+        const saved = localStorage.getItem('dashavatar_offer_end_ts');
+        if (saved && Number(saved) > Date.now() + 60000) {
+          endTime = Number(saved);
+        } else {
+          localStorage.setItem('dashavatar_offer_end_ts', String(endTime));
+        }
+      } catch (err) {}
+
+      function pad(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function tickCountdown() {
+        let diff = Math.max(0, Math.floor((endTime - Date.now()) / 1000));
+        if (diff === 0) {
+          endTime = Date.now() + DURATION_MS;
+          diff = Math.floor(DURATION_MS / 1000);
+        }
+        const hrs = Math.floor(diff / 3600);
+        const mins = Math.floor((diff % 3600) / 60);
+        const secs = diff % 60;
+
+        document.querySelectorAll('.js-cd-hrs').forEach(function (el) { el.textContent = pad(hrs); });
+        document.querySelectorAll('.js-cd-min').forEach(function (el) { el.textContent = pad(mins); });
+        document.querySelectorAll('.js-cd-sec').forEach(function (el) { el.textContent = pad(secs); });
+      }
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      // 5. Dynamic Live Sales Velocity ("9 sales in last 1 hour" + live viewers)
+      let hourlySales = 9;
+      let liveViewers = 24;
+      let copiesLeft = 13;
+
+      function syncVelocity() {
+        const pct = Math.min(96, Math.max(82, 100 - copiesLeft));
+        document.querySelectorAll('.js-hourly-sales').forEach(function (el) { el.textContent = String(hourlySales); });
+        document.querySelectorAll('.js-live-viewers').forEach(function (el) { el.textContent = String(liveViewers); });
+        document.querySelectorAll('.js-copies-left').forEach(function (el) { el.textContent = String(copiesLeft); });
+        document.querySelectorAll('.js-batch-pct').forEach(function (el) { el.textContent = pct + '% बुक हो चुका'; });
+        document.querySelectorAll('.js-batch-bar').forEach(function (el) { el.style.width = pct + '%'; });
+      }
+      syncVelocity();
+
+      setInterval(function () {
+        const delta = Math.random() > 0.45 ? 1 : -1;
+        liveViewers = Math.min(34, Math.max(19, liveViewers + delta));
+        syncVelocity();
+      }, 9000);
+
+      setInterval(function () {
+        if (hourlySales < 14) {
+          hourlySales += 1;
+          if (copiesLeft > 6) copiesLeft -= 1;
+          syncVelocity();
+        }
+      }, 42000);
+
+      // 6. Subtle Rising Golden Hero Particles
+      const particlesWrap = document.getElementById('hero-particles');
+      if (particlesWrap) {
+        for (let i = 0; i < 16; i++) {
+          const dot = document.createElement('span');
+          dot.className = 'hero-particle';
+          const size = 3 + (i % 4) * 2;
+          dot.style.width = size + 'px';
+          dot.style.height = size + 'px';
+          dot.style.left = ((i * 7 + 5) % 94) + '%';
+          dot.style.bottom = (-10 - (i % 5) * 8) + 'px';
+          dot.style.animationDuration = (9 + (i % 6) * 2.5) + 's';
+          dot.style.animationDelay = ((i * 0.9) % 8) + 's';
+          particlesWrap.appendChild(dot);
+        }
+      }
+
+      // 7. Live Social Proof Purchase Toast (16 verified Indian parents)
+      const buyers = [
+        { name: 'स्नेहा जोशी', city: 'पुणे', time: '2 मिनट पहले' },
+        { name: 'रमेश शर्मा', city: 'जयपुर', time: '5 मिनट पहले' },
+        { name: 'पूजा तिवारी', city: 'लखनऊ', time: '8 मिनट पहले' },
+        { name: 'विक्रम पटेल', city: 'अहमदाबाद', time: '12 मिनट पहले' },
+        { name: 'दीपा अय्यर', city: 'चेन्नई', time: '15 मिनट पहले' },
+        { name: 'करण अग्रवाल', city: 'इंदौर', time: '19 मिनट पहले' },
+        { name: 'अनन्या चटर्जी', city: 'कोलकाता', time: '23 मिनट पहले' },
+        { name: 'नेहा देशमुख', city: 'नागपुर', time: '27 मिनट पहले' },
+        { name: 'अमित वर्मा', city: 'दिल्ली', time: '32 मिनट पहले' },
+        { name: 'लक्ष्मी रेड्डी', city: 'हैदराबाद', time: '36 मिनट पहले' },
+        { name: 'मंजूनाथ गौड़ा', city: 'बेंगलुरु', time: '41 मिनट पहले' },
+        { name: 'अंजलि नायर', city: 'कोच्चि', time: '47 मिनट पहले' },
+        { name: 'हरप्रीत कौर', city: 'चंडीगढ़', time: '52 मिनट पहले' },
+        { name: 'श्रुति कुलकर्णी', city: 'मुंबई', time: '58 मिनट पहले' },
+        { name: 'प्रशांत दुबे', city: 'भोपाल', time: '1 घंटा पहले' },
+        { name: 'दिव्या मेनन', city: 'त्रिशूर', time: '1 घंटा पहले' },
+      ];
+
+      const toastEl = document.getElementById('social-proof-toast');
+      const toastBuyer = document.getElementById('toast-buyer');
+      const toastTime = document.getElementById('toast-time');
+      const toastDismiss = document.getElementById('toast-dismiss');
+      let toastIdx = 0;
+      let toastDismissed = false;
+
+      function cycleToast() {
+        if (toastDismissed || !toastEl) return;
+        const b = buyers[toastIdx];
+        if (toastBuyer) toastBuyer.textContent = b.name + ' (' + b.city + ')';
+        if (toastTime) toastTime.textContent = 'सत्यापित · ' + b.time;
+
+        toastEl.classList.remove('opacity-0', 'translate-y-4', 'pointer-events-none');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        setTimeout(function () {
+          if (toastDismissed || !toastEl) return;
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+          toastEl.classList.add('opacity-0', 'translate-y-4', 'pointer-events-none');
+          toastIdx = (toastIdx + 1) % buyers.length;
+          setTimeout(cycleToast, 6000);
+        }, 4500);
+      }
+
+      if (toastDismiss) {
+        toastDismiss.addEventListener('click', function () {
+          toastDismissed = true;
+          if (toastEl) toastEl.classList.add('hidden');
+        });
+      }
+      setTimeout(cycleToast, 11000);
+
+      // 7b. Hero Inline Verified Activity Micro-Ticker
+      const heroTicker = document.getElementById('hero-live-ticker');
+      const heroTimes = ['2m पहले', '4m पहले', '7m पहले', '11m पहले', '14m पहले', '18m पहले'];
+      let heroTickerIdx = 0;
+      if (heroTicker) {
+        setInterval(function () {
+          heroTickerIdx = (heroTickerIdx + 1) % buyers.length;
+          const b = buyers[heroTickerIdx];
+          const t = heroTimes[heroTickerIdx % heroTimes.length];
+          heroTicker.style.opacity = '0';
+          setTimeout(function () {
+            heroTicker.innerHTML = '<strong class="text-gold-bright font-semibold">' + b.name + '</strong> (' + b.city + ') ने अभी डाउनलोड किया &middot; <span class="text-cream/60">' + t + '</span>';
+            heroTicker.style.opacity = '1';
+          }, 260);
+        }, 5500);
+      }
+
+      // 8. Checkout CTA Handler
+      const modal = document.getElementById('checkout-modal');
+      const modalClose = document.getElementById('modal-close');
+      const modalOk = document.getElementById('modal-ok-btn');
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modalOk) modalOk.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+
+      document.querySelectorAll('[data-open-checkout]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (CHECKOUT_URL) {
+            window.location.href = CHECKOUT_URL;
+          } else if (modal) {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+          }
+        });
+      });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var slider = document.getElementById('hero-slider');
+      var track = document.getElementById('hero-track');
+      if (!slider || !track) return;
+
+      var active = 0;
+      var timer = null;
+      var isPaused = false;
+      var touchStartX = null;
+
+      var d0 = document.getElementById('hero-dot-0');
+      var d1 = document.getElementById('hero-dot-1');
+
+      function goTo(idx) {
+        active = idx;
+        track.style.transform = idx === 0 ? 'translateX(0%)' : 'translateX(-50%)';
+        if (d0 && d1) {
+          d0.className = idx === 0
+            ? 'h-2 w-5 rounded-full bg-gold-bright transition-all duration-300 cursor-pointer'
+            : 'h-2 w-2 rounded-full bg-white/60 transition-all duration-300 cursor-pointer';
+          d1.className = idx === 1
+            ? 'h-2 w-5 rounded-full bg-gold-bright transition-all duration-300 cursor-pointer'
+            : 'h-2 w-2 rounded-full bg-white/60 transition-all duration-300 cursor-pointer';
+        }
+      }
+
+      if (d0) d0.addEventListener('click', function (e) { e.stopPropagation(); goTo(0); startAuto(); });
+      if (d1) d1.addEventListener('click', function (e) { e.stopPropagation(); goTo(1); startAuto(); });
+
+      function startAuto() {
+        if (timer) clearInterval(timer);
+        timer = setInterval(function () {
+          if (!isPaused) {
+            goTo(active === 0 ? 1 : 0);
+          }
+        }, 3200);
+      }
+
+      function pause() {
+        isPaused = true;
+      }
+
+      function resume() {
+        isPaused = false;
+        startAuto();
+      }
+
+      // Pause while user places finger or mouse on the image; resume on lift/leave
+      slider.addEventListener('touchstart', function (e) {
+        pause();
+        if (e.touches && e.touches.length === 1) {
+          touchStartX = e.touches[0].clientX;
+        }
+      }, { passive: true });
+
+      slider.addEventListener('touchend', function (e) {
+        if (touchStartX !== null && e.changedTouches && e.changedTouches.length === 1) {
+          var dx = e.changedTouches[0].clientX - touchStartX;
+          if (dx < -35) goTo(1);
+          else if (dx > 35) goTo(0);
+        }
+        touchStartX = null;
+        resume();
+      }, { passive: true });
+
+      slider.addEventListener('touchcancel', function () {
+        touchStartX = null;
+        resume();
+      }, { passive: true });
+
+      slider.addEventListener('mouseenter', pause);
+      slider.addEventListener('mouseleave', resume);
+      slider.addEventListener('pointerdown', pause);
+      slider.addEventListener('pointerup', resume);
+
+      startAuto();
+    })();
+  </script>
+</body>
+</html>
